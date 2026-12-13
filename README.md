@@ -35,13 +35,9 @@ Project Workflow
 4. Model development
 5. Model evaluation
 
-Group leader
+Author
 
 Tinsae Solomon
-
-Members
-
-Blessing Ekeminiaobong John
 
 Computer Science Student | Aspiring Data Scientist
 
