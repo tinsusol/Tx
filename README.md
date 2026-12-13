@@ -39,10 +39,6 @@ Author
 
 Tinsae Solomon
 
-Member
-
-Blessing Ekeminiaobong John
-
 Computer Science Student | Aspiring Data Scientist
 
 ---
