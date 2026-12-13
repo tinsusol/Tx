@@ -1,3 +1,9 @@
-# Display the output 
+person = {
+    "name": "Alex",
+    "age": 22,
+    "country": "Canada",
+    "profession": "Software Developer",
+    "skills": ["Python", "Java", "SQL"]
+}
 
-print ("New python File")
+print(person)
